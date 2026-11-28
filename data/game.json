@@ -1,0 +1,15 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
+  "game": "Valorant",
+  "creator": "sutterismine",
+  "filler_item_name": "Flow State",
+  "starting_items": [
+        {
+          "item_categories": ["Agent License"],
+          "random": 1
+        },
+        {
+          "items": ["Global E License"]
+        }
+  ]
+}

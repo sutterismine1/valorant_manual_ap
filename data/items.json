@@ -1,0 +1,1122 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
+  "data": [
+    {
+      "count": "1",
+      "name": "Astra Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Breach Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Brimstone Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Chamber Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Clove Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Cypher Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Deadlock Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Fade Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Gekko Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Harbor Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Hush Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Iso Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Jett Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "KAY/O Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Killjoy Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Miks Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Neon Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Omen Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Phoenix Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Raze Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Reyna Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Sage Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Skye Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Sova Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Tejo Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Veto Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Viper Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Vyse Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Waylay Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Yoru Agent Unlock",
+      "category": [
+        "Agent License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Sidearm Weapon License",
+      "category": [
+        "Weapon License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "SMG Weapon License",
+      "category": [
+        "Weapon License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Shotgun Weapon License",
+      "category": [
+        "Weapon License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Rifle Weapon License",
+      "category": [
+        "Weapon License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Sniper Weapon License",
+      "category": [
+        "Weapon License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Heavy Weapon License",
+      "category": [
+        "Weapon License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Global Q License",
+      "category": [
+        "Global Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Global E License",
+      "category": [
+        "Global Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Global C License",
+      "category": [
+        "Global Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Global X License",
+      "category": [
+        "Global Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Astra Q License",
+      "category": [
+        "Astra Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Astra C License",
+      "category": [
+        "Astra Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Astra X License",
+      "category": [
+        "Astra Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Breach Q License",
+      "category": [
+        "Breach Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Breach C License",
+      "category": [
+        "Breach Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Breach X License",
+      "category": [
+        "Breach Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Brimstone Q License",
+      "category": [
+        "Brimstone Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Brimstone C License",
+      "category": [
+        "Brimstone Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Brimstone X License",
+      "category": [
+        "Brimstone Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Chamber Q License",
+      "category": [
+        "Chamber Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Chamber C License",
+      "category": [
+        "Chamber Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Chamber X License",
+      "category": [
+        "Chamber Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Clove Q License",
+      "category": [
+        "Clove Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Clove C License",
+      "category": [
+        "Clove Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Clove X License",
+      "category": [
+        "Clove Ability License"
+      ],
+      "useful": true
+    },
+    { "count": 1,
+      "name": "Cypher Q License",
+      "category": [
+        "Cypher Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Cypher C License",
+      "category": [
+        "Cypher Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Cypher X License",
+      "category": [
+        "Cypher Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Deadlock Q License",
+      "category": [
+        "Deadlock Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Deadlock C License",
+      "category": [
+        "Deadlock Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Deadlock X License",
+      "category": [
+        "Deadlock Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Fade Q License",
+      "category": [
+        "Fade Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Fade C License",
+      "category": [
+        "Fade Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Fade X License",
+      "category": [
+        "Fade Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Gekko Q License",
+      "category": [
+        "Gekko Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Gekko C License",
+      "category": [
+        "Gekko Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Gekko X License",
+      "category": [
+        "Gekko Ability License"
+      ],
+      "useful": true
+    },
+    { 
+      "count": 1,
+      "name": "Harbor Q License",
+      "category": [
+        "Harbor Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Harbor C License",
+      "category": [
+        "Harbor Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Harbor X License",
+      "category": [
+        "Harbor Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Hush Q License",
+      "category": [
+        "Hush Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Hush C License",
+      "category": [
+        "Hush Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Hush X License",
+      "category": [
+        "Hush Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Iso Q License",
+      "category": [
+        "Iso Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Iso C License",
+      "category": [
+        "Iso Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Iso X License",
+      "category": [
+        "Iso Ability License"
+      ],
+      "useful": true
+    },
+    { 
+      "count": 1,
+      "name": "Jett Q License",
+      "category": [
+        "Jett Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Jett C License",
+      "category": [
+        "Jett Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Jett X License",
+      "category": [
+        "Jett Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "KAY/O Q License",
+      "category": [
+        "KAY/O Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "KAY/O C License",
+      "category": [
+        "KAY/O Ability License"
+      ],
+      "useful": true
+    },
+    { 
+      "count": 1,
+      "name": "KAY/O X License",
+      "category": [
+        "KAY/O Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Killjoy Q License",
+      "category": [
+        "Killjoy Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Killjoy C License",
+      "category": [
+        "Killjoy Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Killjoy X License",
+      "category": [
+        "Killjoy Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Miks Q License",
+      "category": [
+        "Miks Ability License"
+      ],
+      "progression": true
+    },
+    { "count": 1,
+      "name": "Miks C License",
+      "category": [
+        "Miks Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Miks X License",
+      "category": [
+        "Miks Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Neon Q License",
+      "category": [
+        "Neon Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Neon C License",
+      "category": [
+        "Neon Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Neon X License",
+      "category": [
+        "Neon Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Omen Q License",
+      "category": [
+        "Omen Ability License"
+      ],
+      "progression": true
+    }, 
+    {
+      "count": 1,
+      "name": "Omen C License",
+      "category": [
+        "Omen Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Omen X License",
+      "category": [
+        "Omen Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Phoenix Q License",
+      "category": [
+        "Phoenix Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Phoenix C License",
+      "category": [
+        "Phoenix Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Phoenix X License",
+      "category": [
+        "Phoenix Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Raze Q License",
+      "category": [
+        "Raze Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Raze C License",
+      "category": [
+        "Raze Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Raze X License",
+      "category": [
+        "Raze Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Reyna Q License",
+      "category": [
+        "Reyna Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Reyna C License",
+      "category": [
+        "Reyna Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Reyna X License",
+      "category": [
+        "Reyna Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Sage Q License",
+      "category": [
+        "Sage Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Sage C License",
+      "category": [
+        "Sage Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Sage X License",
+      "category": [
+        "Sage Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Skye Q License",
+      "category": [
+        "Skye Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Skye C License",
+      "category": [
+        "Skye Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Skye X License",
+      "category": [
+        "Skye Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Sova Q License",
+      "category": [
+        "Sova Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Sova C License",
+      "category": [
+        "Sova Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Sova X License",
+      "category": [
+        "Sova Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Tejo Q License",
+      "category": [
+        "Tejo Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Tejo C License",
+      "category": [
+        "Tejo Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Tejo X License",
+      "category": [
+        "Tejo Ability License"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Veto Q License",
+      "category": [
+        "Veto Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Veto C License",
+      "category": [
+        "Veto Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Veto X License",
+      "category": [
+        "Veto Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Viper Q License",
+      "category": [
+        "Viper Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Viper C License",
+      "category": [
+        "Viper Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Viper X License",
+      "category": [
+        "Viper Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Vyse Q License",
+      "category": [
+        "Vyse Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Vyse C License",
+      "category": [
+        "Vyse Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Vyse X License",
+      "category": [
+        "Vyse Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Waylay Q License",
+      "category": [
+        "Waylay Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Waylay C License",
+      "category": [
+        "Waylay Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Waylay X License",
+      "category": [
+        "Waylay Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Yoru Q License",
+      "category": [
+        "Yoru Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Yoru C License",
+      "category": [
+        "Yoru Ability License"
+      ],
+      "useful": true
+    },
+    {
+      "count": 1,
+      "name": "Yoru X License",
+      "category": [
+        "Yoru Ability License"
+      ],
+      "useful": true
+    },
+    { "count": 64,
+      "name": "Progressive FPS Increase",
+      "category": [
+        "FPS Item"
+      ],
+      "useful": true
+    },
+    {
+      "count": 60,
+      "name": "Intel",
+      "category": [
+        "Goal Item"
+      ],
+      "progression": true
+    },
+    {
+      "count": 100,
+      "name": "Mental Reset",
+      "category": [
+        "Cosmetic Filler"
+      ],
+      "filler": true
+    },
+    {
+      "count": 100,
+      "name": "Crosshair Placement",
+      "category": [
+        "Cosmetic Filler"
+      ],
+      "filler": true
+    },
+    {
+      "count": 100,
+      "name": "Good Ping",
+      "category": [
+        "Cosmetic Filler"
+      ],
+      "filler": true
+    },
+    {
+      "count": 100,
+      "name": "One Tap",
+      "category": [
+        "Cosmetic Filler"
+      ],
+      "filler": true
+    },
+        {
+      "count": 10,
+      "name": "Crosshair Trap",
+      "category": [
+        "Round Trap"
+      ],
+      "trap": true
+    },
+    {
+      "count": 10,
+      "name": "Sidearm Only Trap",
+      "category": [
+        "Round Trap"
+      ],
+      "trap": true
+    },
+    {
+      "count": 10,
+      "name": "Ability Lockout Trap",
+      "category": [
+        "Round Trap"
+      ],
+      "trap": true
+    },
+    {
+      "count": 10,
+      "name": "Max Sensitivity Trap",
+      "category": [
+        "Round Trap"
+      ],
+      "trap": true
+    }
+  ]
+}

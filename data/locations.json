@@ -1,0 +1,2344 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+  "data": [
+
+    {
+        "name": "Kill 5 unique enemy agents as Astra",
+        "category": "Variety Killer",
+        "requires": "|Astra Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Astra",
+        "category": "Variety Killer",
+        "requires": "|Astra Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Astra",
+        "category": "Variety Killer",
+        "requires": "|Astra Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Breach",
+        "category": "Variety Killer",
+        "requires": "|Breach Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Breach",
+        "category": "Variety Killer",
+        "requires": "|Breach Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Breach",
+        "category": "Variety Killer",
+        "requires": "|Breach Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Brimstone",
+        "category": "Variety Killer",
+        "requires": "|Brimstone Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Brimstone",
+        "category": "Variety Killer",
+        "requires": "|Brimstone Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Brimstone",
+        "category": "Variety Killer",
+        "requires": "|Brimstone Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Chamber",
+        "category": "Variety Killer",
+        "requires": "|Chamber Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Chamber",
+        "category": "Variety Killer",
+        "requires": "|Chamber Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Chamber",
+        "category": "Variety Killer",
+        "requires": "|Chamber Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Clove",
+        "category": "Variety Killer",
+        "requires": "|Clove Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Clove",
+        "category": "Variety Killer",
+        "requires": "|Clove Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Clove",
+        "category": "Variety Killer",
+        "requires": "|Clove Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Cypher",
+        "category": "Variety Killer",
+        "requires": "|Cypher Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Cypher",
+        "category": "Variety Killer",
+        "requires": "|Cypher Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Cypher",
+        "category": "Variety Killer",
+        "requires": "|Cypher Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Deadlock",
+        "category": "Variety Killer",
+        "requires": "|Deadlock Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Deadlock",
+        "category": "Variety Killer",
+        "requires": "|Deadlock Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Deadlock",
+        "category": "Variety Killer",
+        "requires": "|Deadlock Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Fade",
+        "category": "Variety Killer",
+        "requires": "|Fade Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Fade",
+        "category": "Variety Killer",
+        "requires": "|Fade Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Fade",
+        "category": "Variety Killer",
+        "requires": "|Fade Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Gekko",
+        "category": "Variety Killer",
+        "requires": "|Gekko Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Gekko",
+        "category": "Variety Killer",
+        "requires": "|Gekko Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Gekko",
+        "category": "Variety Killer",
+        "requires": "|Gekko Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Harbor",
+        "category": "Variety Killer",
+        "requires": "|Harbor Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Harbor",
+        "category": "Variety Killer",
+        "requires": "|Harbor Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Harbor",
+        "category": "Variety Killer",
+        "requires": "|Harbor Agent Unlock|"
+    },
+    {
+      "name": "Kill 5 unique enemy agents as Hush",
+      "category": "Variety Killer",
+      "requires": "|Hush Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Hush",
+        "category": "Variety Killer",
+        "requires": "|Hush Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Hush",
+        "category": "Variety Killer",
+        "requires": "|Hush Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Iso",
+        "category": "Variety Killer",
+        "requires": "|Iso Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Iso",
+        "category": "Variety Killer",
+        "requires": "|Iso Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Iso",
+        "category": "Variety Killer",
+        "requires": "|Iso Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Jett",
+        "category": "Variety Killer",
+        "requires": "|Jett Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Jett",
+        "category": "Variety Killer",
+        "requires": "|Jett Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Jett",
+        "category": "Variety Killer",
+        "requires": "|Jett Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as KAY/O",
+        "category": "Variety Killer",
+        "requires": "|KAY/O Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as KAY/O",
+        "category": "Variety Killer",
+        "requires": "|KAY/O Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as KAY/O",
+        "category": "Variety Killer",
+        "requires": "|KAY/O Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Killjoy",
+        "category": "Variety Killer",
+        "requires": "|Killjoy Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Killjoy",
+        "category": "Variety Killer",
+        "requires": "|Killjoy Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Killjoy",
+        "category": "Variety Killer",
+        "requires": "|Killjoy Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Miks",
+        "category": "Variety Killer",
+        "requires": "|Miks Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Miks",
+        "category": "Variety Killer",
+        "requires": "|Miks Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Miks",
+        "category": "Variety Killer",
+        "requires": "|Miks Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Neon",
+        "category": "Variety Killer",
+        "requires": "|Neon Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Neon",
+        "category": "Variety Killer",
+        "requires": "|Neon Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Neon",
+        "category": "Variety Killer",
+        "requires": "|Neon Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Omen",
+        "category": "Variety Killer",
+        "requires": "|Omen Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Omen",
+        "category": "Variety Killer",
+        "requires": "|Omen Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Omen",
+        "category": "Variety Killer",
+        "requires": "|Omen Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Phoenix",
+        "category": "Variety Killer",
+        "requires": "|Phoenix Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Phoenix",
+        "category": "Variety Killer",
+        "requires": "|Phoenix Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Phoenix",
+        "category": "Variety Killer",
+        "requires": "|Phoenix Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Raze",
+        "category": "Variety Killer",
+        "requires": "|Raze Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Raze",
+        "category": "Variety Killer",
+        "requires": "|Raze Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Raze",
+        "category": "Variety Killer",
+        "requires": "|Raze Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Reyna",
+        "category": "Variety Killer",
+        "requires": "|Reyna Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Reyna",
+        "category": "Variety Killer",
+        "requires": "|Reyna Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Reyna",
+        "category": "Variety Killer",
+        "requires": "|Reyna Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Sage",
+        "category": "Variety Killer",
+        "requires": "|Sage Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Sage",
+        "category": "Variety Killer",
+        "requires": "|Sage Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Sage",
+        "category": "Variety Killer",
+        "requires": "|Sage Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Skye",
+        "category": "Variety Killer",
+        "requires": "|Skye Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Skye",
+        "category": "Variety Killer",
+        "requires": "|Skye Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Skye",
+        "category": "Variety Killer",
+        "requires": "|Skye Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Sova",
+        "category": "Variety Killer",
+        "requires": "|Sova Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Sova",
+        "category": "Variety Killer",
+        "requires": "|Sova Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Sova",
+        "category": "Variety Killer",
+        "requires": "|Sova Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Tejo",
+        "category": "Variety Killer",
+        "requires": "|Tejo Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Tejo",
+        "category": "Variety Killer",
+        "requires": "|Tejo Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Tejo",
+        "category": "Variety Killer",
+        "requires": "|Tejo Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Veto",
+        "category": "Variety Killer",
+        "requires": "|Veto Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Veto",
+        "category": "Variety Killer",
+        "requires": "|Veto Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Veto",
+        "category": "Variety Killer",
+        "requires": "|Veto Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Viper",
+        "category": "Variety Killer",
+        "requires": "|Viper Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Viper",
+        "category": "Variety Killer",
+        "requires": "|Viper Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Viper",
+        "category": "Variety Killer",
+        "requires": "|Viper Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Vyse",
+        "category": "Variety Killer",
+        "requires": "|Vyse Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Vyse",
+        "category": "Variety Killer",
+        "requires": "|Vyse Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Vyse",
+        "category": "Variety Killer",
+        "requires": "|Vyse Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Waylay",
+        "category": "Variety Killer",
+        "requires": "|Waylay Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Waylay",
+        "category": "Variety Killer",
+        "requires": "|Waylay Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Waylay",
+        "category": "Variety Killer",
+        "requires": "|Waylay Agent Unlock|"
+    },
+    {
+        "name": "Kill 5 unique enemy agents as Yoru",
+        "category": "Variety Killer",
+        "requires": "|Yoru Agent Unlock|"
+    },
+    {
+        "name": "Kill 10 unique enemy agents as Yoru",
+        "category": "Variety Killer",
+        "requires": "|Yoru Agent Unlock|"
+    },
+    {
+        "name": "Kill 15 unique enemy agents as Yoru",
+        "category": "Variety Killer",
+        "requires": "|Yoru Agent Unlock|"
+    },
+    {
+      "name": "Win 1 game as Astra",
+      "category": "Champion",
+      "requires": "|Astra Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Astra",
+      "category": "Champion",
+      "requires": "|Astra Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Astra",
+      "category": "Champion",
+      "requires": "|Astra Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Breach",
+      "category": "Champion",
+      "requires": "|Breach Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Breach",
+      "category": "Champion",
+      "requires": "|Breach Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Breach",
+      "category": "Champion",
+      "requires": "|Breach Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Brimstone",
+      "category": "Champion",
+      "requires": "|Brimstone Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Brimstone",
+      "category": "Champion",
+      "requires": "|Brimstone Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Brimstone",
+      "category": "Champion",
+      "requires": "|Brimstone Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Chamber",
+      "category": "Champion",
+      "requires": "|Chamber Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Chamber",
+      "category": "Champion",
+      "requires": "|Chamber Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Chamber",
+      "category": "Champion",
+      "requires": "|Chamber Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Clove",
+      "category": "Champion",
+      "requires": "|Clove Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Clove",
+      "category": "Champion",
+      "requires": "|Clove Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Clove",
+      "category": "Champion",
+      "requires": "|Clove Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Cypher",
+      "category": "Champion",
+      "requires": "|Cypher Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Cypher",
+      "category": "Champion",
+      "requires": "|Cypher Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Cypher",
+      "category": "Champion",
+      "requires": "|Cypher Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Deadlock",
+      "category": "Champion",
+      "requires": "|Deadlock Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Deadlock",
+      "category": "Champion",
+      "requires": "|Deadlock Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Deadlock",
+      "category": "Champion",
+      "requires": "|Deadlock Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Fade",
+      "category": "Champion",
+      "requires": "|Fade Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Fade",
+      "category": "Champion",
+      "requires": "|Fade Agent Unlock| and |@Weapon License|" 
+    },
+    {
+      "name": "Win 3 games as Fade",
+      "category": "Champion",
+      "requires": "|Fade Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Gekko",
+      "category": "Champion",
+      "requires": "|Gekko Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Gekko",
+      "category": "Champion",
+      "requires": "|Gekko Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Gekko",
+      "category": "Champion",
+      "requires": "|Gekko Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Harbor",
+      "category": "Champion",
+      "requires": "|Harbor Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Harbor",
+      "category": "Champion",
+      "requires": "|Harbor Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Harbor",
+      "category": "Champion",
+      "requires": "|Harbor Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Hush",
+      "category": "Champion",
+      "requires": "|Hush Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Hush",
+      "category": "Champion",
+      "requires": "|Hush Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Hush",
+      "category": "Champion",
+      "requires": "|Hush Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Iso",
+      "category": "Champion",
+      "requires": "|Iso Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Iso",
+      "category": "Champion",
+      "requires": "|Iso Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Iso",
+      "category": "Champion",
+      "requires": "|Iso Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Jett",
+      "category": "Champion",
+      "requires": "|Jett Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Jett",
+      "category": "Champion",
+      "requires": "|Jett Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Jett",
+      "category": "Champion",
+      "requires": "|Jett Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as KAY/O",
+      "category": "Champion",
+      "requires": "|KAY/O Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as KAY/O",
+      "category": "Champion",
+      "requires": "|KAY/O Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as KAY/O",
+      "category": "Champion",
+      "requires": "|KAY/O Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Killjoy",
+      "category": "Champion",
+      "requires": "|Killjoy Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Killjoy",
+      "category": "Champion",
+      "requires": "|Killjoy Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Killjoy",
+      "category": "Champion",
+      "requires": "|Killjoy Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Miks",
+      "category": "Champion",
+      "requires": "|Miks Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Miks",
+      "category": "Champion",
+      "requires": "|Miks Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Miks",
+      "category": "Champion",
+      "requires": "|Miks Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Neon",
+      "category": "Champion",
+      "requires": "|Neon Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Neon",
+      "category": "Champion",
+      "requires": "|Neon Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Neon",
+      "category": "Champion",
+      "requires": "|Neon Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Omen",
+      "category": "Champion",
+      "requires": "|Omen Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Omen",
+      "category": "Champion",
+      "requires": "|Omen Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Omen",
+      "category": "Champion",
+      "requires": "|Omen Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Phoenix",
+      "category": "Champion",
+      "requires": "|Phoenix Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Phoenix",
+      "category": "Champion",
+      "requires": "|Phoenix Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Phoenix",
+      "category": "Champion",
+      "requires": "|Phoenix Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Raze",
+      "category": "Champion",
+      "requires": "|Raze Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Raze",
+      "category": "Champion",
+      "requires": "|Raze Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Raze",
+      "category": "Champion",
+      "requires": "|Raze Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Reyna",
+      "category": "Champion",
+      "requires": "|Reyna Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Reyna",
+      "category": "Champion",
+      "requires": "|Reyna Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Reyna",
+      "category": "Champion",
+      "requires": "|Reyna Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Sage",
+      "category": "Champion",
+      "requires": "|Sage Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Sage",
+      "category": "Champion",
+      "requires": "|Sage Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Sage",
+      "category": "Champion",
+      "requires": "|Sage Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Skye",
+      "category": "Champion",
+      "requires": "|Skye Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Skye",
+      "category": "Champion",
+      "requires": "|Skye Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Skye",
+      "category": "Champion",
+      "requires": "|Skye Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Sova",
+      "category": "Champion",
+      "requires": "|Sova Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Sova",
+      "category": "Champion",
+      "requires": "|Sova Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Sova",
+      "category": "Champion",
+      "requires": "|Sova Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Tejo",
+      "category": "Champion",
+      "requires": "|Tejo Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Tejo",
+      "category": "Champion",
+      "requires": "|Tejo Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Tejo",
+      "category": "Champion",
+      "requires": "|Tejo Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Veto",
+      "category": "Champion",
+      "requires": "|Veto Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Veto",
+      "category": "Champion",
+      "requires": "|Veto Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Veto",
+      "category": "Champion",
+      "requires": "|Veto Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Viper",
+      "category": "Champion",
+      "requires": "|Viper Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Viper",
+      "category": "Champion",
+      "requires": "|Viper Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Viper",
+      "category": "Champion",
+      "requires": "|Viper Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Vyse",
+      "category": "Champion",
+      "requires": "|Vyse Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Vyse",
+      "category": "Champion",
+      "requires": "|Vyse Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Vyse",
+      "category": "Champion",
+      "requires": "|Vyse Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Waylay",
+      "category": "Champion",
+      "requires": "|Waylay Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Waylay",
+      "category": "Champion",
+      "requires": "|Waylay Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Waylay",
+      "category": "Champion",
+      "requires": "|Waylay Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 1 game as Yoru",
+      "category": "Champion",
+      "requires": "|Yoru Agent Unlock|"
+    },
+    {
+      "name": "Win 2 games as Yoru",
+      "category": "Champion",
+      "requires": "|Yoru Agent Unlock| and |@Weapon License|"
+    },
+    {
+      "name": "Win 3 games as Yoru",
+      "category": "Champion",
+      "requires": "|Yoru Agent Unlock| and |@Weapon License|"
+    },
+    {
+        "name": "Assist a teammate as Astra",
+        "category": "Team Player",
+        "requires": "|Astra Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Astra",
+        "category": "Team Player",
+        "requires": "|Astra Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Astra",
+        "category": "Team Player",
+        "requires": "|Astra Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Breach",
+        "category": "Team Player",
+        "requires": "|Breach Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Breach",
+        "category": "Team Player",
+        "requires": "|Breach Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Breach",
+        "category": "Team Player",
+        "requires": "|Breach Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Brimstone",
+        "category": "Team Player",
+        "requires": "|Brimstone Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Brimstone",
+        "category": "Team Player",
+        "requires": "|Brimstone Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Brimstone",
+        "category": "Team Player",
+        "requires": "|Brimstone Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Chamber",
+        "category": "Team Player",
+        "requires": "|Chamber Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Chamber",
+        "category": "Team Player",
+        "requires": "|Chamber Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Chamber",
+        "category": "Team Player",
+        "requires": "|Chamber Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Clove",
+        "category": "Team Player",
+        "requires": "|Clove Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Clove",
+        "category": "Team Player",
+        "requires": "|Clove Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Clove",
+        "category": "Team Player",
+        "requires": "|Clove Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Cypher",
+        "category": "Team Player",
+        "requires": "|Cypher Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Cypher",
+        "category": "Team Player",
+        "requires": "|Cypher Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Cypher",
+        "category": "Team Player",
+        "requires": "|Cypher Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Deadlock",
+        "category": "Team Player",
+        "requires": "|Deadlock Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Deadlock",
+        "category": "Team Player",
+        "requires": "|Deadlock Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Deadlock",
+        "category": "Team Player",
+        "requires": "|Deadlock Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Fade",
+        "category": "Team Player",
+        "requires": "|Fade Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Fade",
+        "category": "Team Player",
+        "requires": "|Fade Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Fade",
+        "category": "Team Player",
+        "requires": "|Fade Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Gekko",
+        "category": "Team Player",
+        "requires": "|Gekko Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Gekko",
+        "category": "Team Player",
+        "requires": "|Gekko Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Gekko",
+        "category": "Team Player",
+        "requires": "|Gekko Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Harbor",
+        "category": "Team Player",
+        "requires": "|Harbor Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Harbor",
+        "category": "Team Player",
+        "requires": "|Harbor Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Harbor",
+        "category": "Team Player",
+        "requires": "|Harbor Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Hush",
+        "category": "Team Player",
+        "requires": "|Hush Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Hush",
+        "category": "Team Player",
+        "requires": "|Hush Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Hush",
+        "category": "Team Player",
+        "requires": "|Hush Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Iso",
+        "category": "Team Player",
+        "requires": "|Iso Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Iso",
+        "category": "Team Player",
+        "requires": "|Iso Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Iso",
+        "category": "Team Player",
+        "requires": "|Iso Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Jett",
+        "category": "Team Player",
+        "requires": "|Jett Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Jett",
+        "category": "Team Player",
+        "requires": "|Jett Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Jett",
+        "category": "Team Player",
+        "requires": "|Jett Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as KAY/O",
+        "category": "Team Player",
+        "requires": "|KAY/O Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as KAY/O",
+        "category": "Team Player",
+        "requires": "|KAY/O Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as KAY/O",
+        "category": "Team Player",
+        "requires": "|KAY/O Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Killjoy",
+        "category": "Team Player",
+        "requires": "|Killjoy Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Killjoy",
+        "category": "Team Player",
+        "requires": "|Killjoy Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Killjoy",
+        "category": "Team Player",
+        "requires": "|Killjoy Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Miks",
+        "category": "Team Player",
+        "requires": "|Miks Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Miks",
+        "category": "Team Player",
+        "requires": "|Miks Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Miks",
+        "category": "Team Player",
+        "requires": "|Miks Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Neon",
+        "category": "Team Player",
+        "requires": "|Neon Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Neon",
+        "category": "Team Player",
+        "requires": "|Neon Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Neon",
+        "category": "Team Player",
+        "requires": "|Neon Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Omen",
+        "category": "Team Player",
+        "requires": "|Omen Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Omen",
+        "category": "Team Player",
+        "requires": "|Omen Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Omen",
+        "category": "Team Player",
+        "requires": "|Omen Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Phoenix",
+        "category": "Team Player",
+        "requires": "|Phoenix Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Phoenix",
+        "category": "Team Player",
+        "requires": "|Phoenix Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Phoenix",
+        "category": "Team Player",
+        "requires": "|Phoenix Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Raze",
+        "category": "Team Player",
+        "requires": "|Raze Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Raze",
+        "category": "Team Player",
+        "requires": "|Raze Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Raze",
+        "category": "Team Player",
+        "requires": "|Raze Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Reyna",
+        "category": "Team Player",
+        "requires": "|Reyna Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Reyna",
+        "category": "Team Player",
+        "requires": "|Reyna Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Reyna",
+        "category": "Team Player",
+        "requires": "|Reyna Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Sage",
+        "category": "Team Player",
+        "requires": "|Sage Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Sage",
+        "category": "Team Player",
+        "requires": "|Sage Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Sage",
+        "category": "Team Player",
+        "requires": "|Sage Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Skye",
+        "category": "Team Player",
+        "requires": "|Skye Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Skye",
+        "category": "Team Player",
+        "requires": "|Skye Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Skye",
+        "category": "Team Player",
+        "requires": "|Skye Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Sova",
+        "category": "Team Player",
+        "requires": "|Sova Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Sova",
+        "category": "Team Player",
+        "requires": "|Sova Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Sova",
+        "category": "Team Player",
+        "requires": "|Sova Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Tejo",
+        "category": "Team Player",
+        "requires": "|Tejo Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Tejo",
+        "category": "Team Player",
+        "requires": "|Tejo Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Tejo",
+        "category": "Team Player",
+        "requires": "|Tejo Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Veto",
+        "category": "Team Player",
+        "requires": "|Veto Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Veto",
+        "category": "Team Player",
+        "requires": "|Veto Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Veto",
+        "category": "Team Player",
+        "requires": "|Veto Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Viper",
+        "category": "Team Player",
+        "requires": "|Viper Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Viper",
+        "category": "Team Player",
+        "requires": "|Viper Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Viper",
+        "category": "Team Player",
+        "requires": "|Viper Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Vyse",
+        "category": "Team Player",
+        "requires": "|Vyse Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Vyse",
+        "category": "Team Player",
+        "requires": "|Vyse Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Vyse",
+        "category": "Team Player",
+        "requires": "|Vyse Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Waylay",
+        "category": "Team Player",
+        "requires": "|Waylay Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Waylay",
+        "category": "Team Player",
+        "requires": "|Waylay Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Waylay",
+        "category": "Team Player",
+        "requires": "|Waylay Agent Unlock|"
+    },
+    {
+        "name": "Assist a teammate as Yoru",
+        "category": "Team Player",
+        "requires": "|Yoru Agent Unlock|"
+    },
+    {
+        "name": "Record 10 assists across multiple matches as Yoru",
+        "category": "Team Player",
+        "requires": "|Yoru Agent Unlock|"
+    },
+    {
+        "name": "Record 20 assists across multiple matches as Yoru",
+        "category": "Team Player",
+        "requires": "|Yoru Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Astra",
+        "category": "Bounty Hunter",
+        "requires": "|Astra Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Astra",
+        "category": "Bounty Hunter",
+        "requires": "|Astra Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Astra",
+        "category": "Bounty Hunter",
+        "requires": "|Astra Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Breach",
+        "category": "Bounty Hunter",
+        "requires": "|Breach Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Breach",
+        "category": "Bounty Hunter",
+        "requires": "|Breach Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Breach",
+        "category": "Bounty Hunter",
+        "requires": "|Breach Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Brimstone",
+        "category": "Bounty Hunter",
+        "requires": "|Brimstone Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Brimstone",
+        "category": "Bounty Hunter",
+        "requires": "|Brimstone Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Brimstone",
+        "category": "Bounty Hunter",
+        "requires": "|Brimstone Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Chamber",
+        "category": "Bounty Hunter",
+        "requires": "|Chamber Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Chamber",
+        "category": "Bounty Hunter",
+        "requires": "|Chamber Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Chamber",
+        "category": "Bounty Hunter",
+        "requires": "|Chamber Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Clove",
+        "category": "Bounty Hunter",
+        "requires": "|Clove Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Clove",
+        "category": "Bounty Hunter",
+        "requires": "|Clove Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Clove",
+        "category": "Bounty Hunter",
+        "requires": "|Clove Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Cypher",
+        "category": "Bounty Hunter",
+        "requires": "|Cypher Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Cypher",
+        "category": "Bounty Hunter",
+        "requires": "|Cypher Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Cypher",
+        "category": "Bounty Hunter",
+        "requires": "|Cypher Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Deadlock",
+        "category": "Bounty Hunter",
+        "requires": "|Deadlock Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Deadlock",
+        "category": "Bounty Hunter",
+        "requires": "|Deadlock Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Deadlock",
+        "category": "Bounty Hunter",
+        "requires": "|Deadlock Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Fade",
+        "category": "Bounty Hunter",
+        "requires": "|Fade Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Fade",
+        "category": "Bounty Hunter",
+        "requires": "|Fade Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Fade",
+        "category": "Bounty Hunter",
+        "requires": "|Fade Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Gekko",
+        "category": "Bounty Hunter",
+        "requires": "|Gekko Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Gekko",
+        "category": "Bounty Hunter",
+        "requires": "|Gekko Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Gekko",
+        "category": "Bounty Hunter",
+        "requires": "|Gekko Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Harbor",
+        "category": "Bounty Hunter",
+        "requires": "|Harbor Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Harbor",
+        "category": "Bounty Hunter",
+        "requires": "|Harbor Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Harbor",
+        "category": "Bounty Hunter",
+        "requires": "|Harbor Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Hush",
+        "category": "Bounty Hunter",
+        "requires": "|Hush Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Hush",
+        "category": "Bounty Hunter",
+        "requires": "|Hush Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Hush",
+        "category": "Bounty Hunter",
+        "requires": "|Hush Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Iso",
+        "category": "Bounty Hunter",
+        "requires": "|Iso Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Iso",
+        "category": "Bounty Hunter",
+        "requires": "|Iso Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Iso",
+        "category": "Bounty Hunter",
+        "requires": "|Iso Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Jett",
+        "category": "Bounty Hunter",
+        "requires": "|Jett Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Jett",
+        "category": "Bounty Hunter",
+        "requires": "|Jett Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Jett",
+        "category": "Bounty Hunter",
+        "requires": "|Jett Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as KAY/O",
+        "category": "Bounty Hunter",
+        "requires": "|KAY/O Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as KAY/O",
+        "category": "Bounty Hunter",
+        "requires": "|KAY/O Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as KAY/O",
+        "category": "Bounty Hunter",
+        "requires": "|KAY/O Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Killjoy",
+        "category": "Bounty Hunter",
+        "requires": "|Killjoy Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Killjoy",
+        "category": "Bounty Hunter",
+        "requires": "|Killjoy Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Killjoy",
+        "category": "Bounty Hunter",
+        "requires": "|Killjoy Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Miks",
+        "category": "Bounty Hunter",
+        "requires": "|Miks Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Miks",
+        "category": "Bounty Hunter",
+        "requires": "|Miks Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Miks",
+        "category": "Bounty Hunter",
+        "requires": "|Miks Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Neon",
+        "category": "Bounty Hunter",
+        "requires": "|Neon Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Neon",
+        "category": "Bounty Hunter",
+        "requires": "|Neon Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Neon",
+        "category": "Bounty Hunter",
+        "requires": "|Neon Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Omen",
+        "category": "Bounty Hunter",
+        "requires": "|Omen Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Omen",
+        "category": "Bounty Hunter",
+        "requires": "|Omen Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Omen",
+        "category": "Bounty Hunter",
+        "requires": "|Omen Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Phoenix",
+        "category": "Bounty Hunter",
+        "requires": "|Phoenix Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Phoenix",
+        "category": "Bounty Hunter",
+        "requires": "|Phoenix Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Phoenix",
+        "category": "Bounty Hunter",
+        "requires": "|Phoenix Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Raze",
+        "category": "Bounty Hunter",
+        "requires": "|Raze Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Raze",
+        "category": "Bounty Hunter",
+        "requires": "|Raze Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Raze",
+        "category": "Bounty Hunter",
+        "requires": "|Raze Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Reyna",
+        "category": "Bounty Hunter",
+        "requires": "|Reyna Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Reyna",
+        "category": "Bounty Hunter",
+        "requires": "|Reyna Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Reyna",
+        "category": "Bounty Hunter",
+        "requires": "|Reyna Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Sage",
+        "category": "Bounty Hunter",
+        "requires": "|Sage Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Sage",
+        "category": "Bounty Hunter",
+        "requires": "|Sage Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Sage",
+        "category": "Bounty Hunter",
+        "requires": "|Sage Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Skye",
+        "category": "Bounty Hunter",
+        "requires": "|Skye Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Skye",
+        "category": "Bounty Hunter",
+        "requires": "|Skye Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Skye",
+        "category": "Bounty Hunter",
+        "requires": "|Skye Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Sova",
+        "category": "Bounty Hunter",
+        "requires": "|Sova Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Sova",
+        "category": "Bounty Hunter",
+        "requires": "|Sova Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Sova",
+        "category": "Bounty Hunter",
+        "requires": "|Sova Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Tejo",
+        "category": "Bounty Hunter",
+        "requires": "|Tejo Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Tejo",
+        "category": "Bounty Hunter",
+        "requires": "|Tejo Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Tejo",
+        "category": "Bounty Hunter",
+        "requires": "|Tejo Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Veto",
+        "category": "Bounty Hunter",
+        "requires": "|Veto Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Veto",
+        "category": "Bounty Hunter",
+        "requires": "|Veto Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Veto",
+        "category": "Bounty Hunter",
+        "requires": "|Veto Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Viper",
+        "category": "Bounty Hunter",
+        "requires": "|Viper Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Viper",
+        "category": "Bounty Hunter",
+        "requires": "|Viper Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Viper",
+        "category": "Bounty Hunter",
+        "requires": "|Viper Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Vyse",
+        "category": "Bounty Hunter",
+        "requires": "|Vyse Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Vyse",
+        "category": "Bounty Hunter",
+        "requires": "|Vyse Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Vyse",
+        "category": "Bounty Hunter",
+        "requires": "|Vyse Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Waylay",
+        "category": "Bounty Hunter",
+        "requires": "|Waylay Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Waylay",
+        "category": "Bounty Hunter",
+        "requires": "|Waylay Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Waylay",
+        "category": "Bounty Hunter",
+        "requires": "|Waylay Agent Unlock|"
+    },
+    {
+        "name": "Kill a Jett as Yoru",
+        "category": "Bounty Hunter",
+        "requires": "|Yoru Agent Unlock|"
+    },
+    {
+        "name": "Kill a Reyna as Yoru",
+        "category": "Bounty Hunter",
+        "requires": "|Yoru Agent Unlock|"
+    },
+    {
+        "name": "Kill a Clove as Yoru",
+        "category": "Bounty Hunter",
+        "requires": "|Yoru Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Astra",
+        "category": "Agent Mastery",
+        "requires": "|Astra Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Astra",
+        "category": "Agent Mastery",
+        "requires": "|Astra Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Astra",
+        "category": "Agent Mastery",
+        "requires": "|Astra Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Breach",
+        "category": "Agent Mastery",
+        "requires": "|Breach Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Breach",
+        "category": "Agent Mastery",
+        "requires": "|Breach Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Breach",
+        "category": "Agent Mastery",
+        "requires": "|Breach Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Brimstone",
+        "category": "Agent Mastery",
+        "requires": "|Brimstone Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Brimstone",
+        "category": "Agent Mastery",
+        "requires": "|Brimstone Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Brimstone",
+        "category": "Agent Mastery",
+        "requires": "|Brimstone Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Chamber",
+        "category": "Agent Mastery",
+        "requires": "|Chamber Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Chamber",
+        "category": "Agent Mastery",
+        "requires": "|Chamber Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Chamber",
+        "category": "Agent Mastery",
+        "requires": "|Chamber Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Clove",
+        "category": "Agent Mastery",
+        "requires": "|Clove Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Clove",
+        "category": "Agent Mastery",
+        "requires": "|Clove Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Clove",
+        "category": "Agent Mastery",
+        "requires": "|Clove Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Cypher",
+        "category": "Agent Mastery",
+        "requires": "|Cypher Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Cypher",
+        "category": "Agent Mastery",
+        "requires": "|Cypher Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Cypher",
+        "category": "Agent Mastery",
+        "requires": "|Cypher Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Deadlock",
+        "category": "Agent Mastery",
+        "requires": "|Deadlock Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Deadlock",
+        "category": "Agent Mastery",
+        "requires": "|Deadlock Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Deadlock",
+        "category": "Agent Mastery",
+        "requires": "|Deadlock Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Fade",
+        "category": "Agent Mastery",
+        "requires": "|Fade Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Fade",
+        "category": "Agent Mastery",
+        "requires": "|Fade Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Fade",
+        "category": "Agent Mastery",
+        "requires": "|Fade Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Gekko",
+        "category": "Agent Mastery",
+        "requires": "|Gekko Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Gekko",
+        "category": "Agent Mastery",
+        "requires": "|Gekko Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Gekko",
+        "category": "Agent Mastery",
+        "requires": "|Gekko Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Harbor",
+        "category": "Agent Mastery",
+        "requires": "|Harbor Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Harbor",
+        "category": "Agent Mastery",
+        "requires": "|Harbor Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Harbor",
+        "category": "Agent Mastery",
+        "requires": "|Harbor Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Hush",
+        "category": "Agent Mastery",
+        "requires": "|Hush Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Hush",
+        "category": "Agent Mastery",
+        "requires": "|Hush Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Hush",
+        "category": "Agent Mastery",
+        "requires": "|Hush Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Iso",
+        "category": "Agent Mastery",
+        "requires": "|Iso Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Iso",
+        "category": "Agent Mastery",
+        "requires": "|Iso Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Iso",
+        "category": "Agent Mastery",
+        "requires": "|Iso Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Jett",
+        "category": "Agent Mastery",
+        "requires": "|Jett Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Jett",
+        "category": "Agent Mastery",
+        "requires": "|Jett Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Jett",
+        "category": "Agent Mastery",
+        "requires": "|Jett Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as KAY/O",
+        "category": "Agent Mastery",
+        "requires": "|KAY/O Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as KAY/O",
+        "category": "Agent Mastery",
+        "requires": "|KAY/O Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as KAY/O",
+        "category": "Agent Mastery",
+        "requires": "|KAY/O Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Killjoy",
+        "category": "Agent Mastery",
+        "requires": "|Killjoy Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Killjoy",
+        "category": "Agent Mastery",
+        "requires": "|Killjoy Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Killjoy",
+        "category": "Agent Mastery",
+        "requires": "|Killjoy Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Miks",
+        "category": "Agent Mastery",
+        "requires": "|Miks Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Miks",
+        "category": "Agent Mastery",
+        "requires": "|Miks Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Miks",
+        "category": "Agent Mastery",
+        "requires": "|Miks Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Neon",
+        "category": "Agent Mastery",
+        "requires": "|Neon Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Neon",
+        "category": "Agent Mastery",
+        "requires": "|Neon Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Neon",
+        "category": "Agent Mastery",
+        "requires": "|Neon Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Omen",
+        "category": "Agent Mastery",
+        "requires": "|Omen Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Omen",
+        "category": "Agent Mastery",
+        "requires": "|Omen Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Omen",
+        "category": "Agent Mastery",
+        "requires": "|Omen Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Phoenix",
+        "category": "Agent Mastery",
+        "requires": "|Phoenix Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Phoenix",
+        "category": "Agent Mastery",
+        "requires": "|Phoenix Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Phoenix",
+        "category": "Agent Mastery",
+        "requires": "|Phoenix Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Raze",
+        "category": "Agent Mastery",
+        "requires": "|Raze Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Raze",
+        "category": "Agent Mastery",
+        "requires": "|Raze Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Raze",
+        "category": "Agent Mastery",
+        "requires": "|Raze Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Reyna",
+        "category": "Agent Mastery",
+        "requires": "|Reyna Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Reyna",
+        "category": "Agent Mastery",
+        "requires": "|Reyna Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Reyna",
+        "category": "Agent Mastery",
+        "requires": "|Reyna Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Sage",
+        "category": "Agent Mastery",
+        "requires": "|Sage Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Sage",
+        "category": "Agent Mastery",
+        "requires": "|Sage Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Sage",
+        "category": "Agent Mastery",
+        "requires": "|Sage Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Skye",
+        "category": "Agent Mastery",
+        "requires": "|Skye Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Skye",
+        "category": "Agent Mastery",
+        "requires": "|Skye Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Skye",
+        "category": "Agent Mastery",
+        "requires": "|Skye Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Sova",
+        "category": "Agent Mastery",
+        "requires": "|Sova Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Sova",
+        "category": "Agent Mastery",
+        "requires": "|Sova Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Sova",
+        "category": "Agent Mastery",
+        "requires": "|Sova Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Tejo",
+        "category": "Agent Mastery",
+        "requires": "|Tejo Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Tejo",
+        "category": "Agent Mastery",
+        "requires": "|Tejo Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Tejo",
+        "category": "Agent Mastery",
+        "requires": "|Tejo Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Veto",
+        "category": "Agent Mastery",
+        "requires": "|Veto Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Veto",
+        "category": "Agent Mastery",
+        "requires": "|Veto Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Veto",
+        "category": "Agent Mastery",
+        "requires": "|Veto Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Viper",
+        "category": "Agent Mastery",
+        "requires": "|Viper Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Viper",
+        "category": "Agent Mastery",
+        "requires": "|Viper Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Viper",
+        "category": "Agent Mastery",
+        "requires": "|Viper Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Vyse",
+        "category": "Agent Mastery",
+        "requires": "|Vyse Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Vyse",
+        "category": "Agent Mastery",
+        "requires": "|Vyse Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Vyse",
+        "category": "Agent Mastery",
+        "requires": "|Vyse Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Waylay",
+        "category": "Agent Mastery",
+        "requires": "|Waylay Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Waylay",
+        "category": "Agent Mastery",
+        "requires": "|Waylay Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Waylay",
+        "category": "Agent Mastery",
+        "requires": "|Waylay Agent Unlock|"
+    },
+    {
+        "name": "Get 20 kills across multiple matches as Yoru",
+        "category": "Agent Mastery",
+        "requires": "|Yoru Agent Unlock|"
+    },
+    {
+        "name": "Get 40 kills across multiple matches as Yoru",
+        "category": "Agent Mastery",
+        "requires": "|Yoru Agent Unlock|"
+    },
+    {
+        "name": "Get 60 kills across multiple matches as Yoru",
+        "category": "Agent Mastery",
+        "requires": "|Yoru Agent Unlock|"
+    },
+    {
+      "name": "Get a kill with an ultimate ability as any agent (has to have a unique kill feed such as Raze's Showstopper)",
+      "category": [
+        "General Challenge"
+      ],
+      "requires": "(|Brimstone Agent Unlock| and (|Brimstone X License| or |Global X License|)) or (|Raze Agent Unlock| and (|Raze X License| or |Global X License|)) or (|Sova Agent Unlock| and (|Sova X License| or |Global X License|)) or (|Chamber Agent Unlock| and (|Chamber X License| or |Global X License|)) or (|Neon Agent Unlock| and (|Neon X License| or |Global X License|)) or (|Jett Agent Unlock| and (|Jett X License| or |Global X License|)) or (|Neon Agent Unlock| and (|Neon X License| or |Global X License|)) or (|Deadlock Agent Unlock| and (|Deadlock X License| or |Global X License|)) or (|Tejo Agent Unlock| and (|Tejo X License| or |Global X License|))" 
+    },
+    {
+      "name": "Get 20 kills with the classic pistol across multiple matches",
+      "category": [
+        "General Challenge"
+      ]
+    },
+    {
+      "name": "Get 20 kills with the non-classic sidearms across multiple matches",
+      "category": [
+        "General Challenge"
+      ],
+      "requires": "|Sidearm Weapon License|"
+    },
+    {
+      "name": "Get 20 kills with the rifles across multiple matches",
+      "category": [
+        "General Challenge"
+      ],
+      "requires": "|Rifle Weapon License|"
+    },
+    {
+      "name": "Get 20 kills with the SMGs across multiple matches",
+      "category": [
+        "General Challenge"
+      ],
+      "requires": "|SMG Weapon License|"
+    },
+    {
+      "name": "Get 20 kills with the shotguns across multiple matches",
+      "category": [
+        "General Challenge"
+      ],
+      "requires": "|Shotgun Weapon License|"
+    },
+    {
+      "name": "Get 20 kills with the sniper rifles across multiple matches",
+      "category": [
+        "General Challenge"
+      ],
+      "requires": "|Sniper Weapon License|"
+    },
+    {
+      "name": "Get 20 kills with the heavy weapons across multiple matches",
+      "category": [
+        "General Challenge"
+      ],
+      "requires": "|Heavy Weapon License|"
+    },
+    {
+      "name": "Finish a match with a util usage of 4.0 or higher as any agent",
+      "category": [
+        "General Challenge"
+      ],
+      "requires": "(|Brimstone Agent Unlock| and ((|Brimstone C License| or |Global C License|) and (|Brimstone Q License| or |Global Q License|))) or (|Cypher Agent Unlock| and ((|Cypher C License| or |Global C License|) and (|Cypher Q License| or |Global Q License|))) or (|Miks Agent Unlock| and ((|Miks C License| or |Global C License|) and (|Miks Q License| or |Global Q License|))) or (|Omen Agent Unlock| and ((|Omen C License| or |Global C License|) and (|Omen Q License| or |Global Q License|)))"
+    },
+    {
+      "name": "Successfully retake 5 times across multiple matches",
+      "category": [
+        "General Challenge"
+      ]
+    },
+    {
+      "name": "Plant the spike 5 times across multiple matches",
+      "category": [
+        "General Challenge"
+      ]
+    },
+    {
+      "name": "Defuse the spike 5 times across multiple matches",
+      "category": [
+        "General Challenge"
+      ]
+    },
+    {
+      "victory": true,
+      "name": "Win a match as the top frag after collecting 45 Intel Items",
+      "category": [
+        "Goal"
+      ],
+      "requires": "|Intel:45|"
+    }
+  ]
+}
